@@ -14844,5 +14844,44 @@
     "start_date_local": "2026-11-27T19:20:41",
     "type": "WeightTraining",
     "year": 2026
+  },
+  {
+    "date": "2026-12-01",
+    "distance": 7505.759765625,
+    "elevation_gain": 50.85000002384186,
+    "id": "25253825082",
+    "moving_time": 2857.1720123291016,
+    "name": "Melbourne - Base",
+    "raw_activity_type": "running",
+    "raw_type": "running",
+    "start_date_local": "2026-12-01T19:15:10",
+    "type": "Run",
+    "year": 2026
+  },
+  {
+    "date": "2026-12-02",
+    "distance": 5248.72021484375,
+    "elevation_gain": 69.07999999821186,
+    "id": "25263503397",
+    "moving_time": 2018.271987915039,
+    "name": "Melbourne - Base",
+    "raw_activity_type": "running",
+    "raw_type": "running",
+    "start_date_local": "2026-12-02T13:14:18",
+    "type": "Run",
+    "year": 2026
+  },
+  {
+    "date": "2026-12-02",
+    "distance": 0.0,
+    "elevation_gain": 0.0,
+    "id": "25264341514",
+    "moving_time": 1053.56005859375,
+    "name": "Strength",
+    "raw_activity_type": "strength_training",
+    "raw_type": "strength_training",
+    "start_date_local": "2026-12-02T16:55:06",
+    "type": "WeightTraining",
+    "year": 2026
   }
 ]

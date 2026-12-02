@@ -7993,6 +7993,27 @@
       "subtype": "strength_training",
       "type": "WeightTraining",
       "year": 2026
+    },
+    {
+      "date": "2026-12-01",
+      "hour": 19,
+      "subtype": "running",
+      "type": "Run",
+      "year": 2026
+    },
+    {
+      "date": "2026-12-02",
+      "hour": 13,
+      "subtype": "running",
+      "type": "Run",
+      "year": 2026
+    },
+    {
+      "date": "2026-12-02",
+      "hour": 16,
+      "subtype": "strength_training",
+      "type": "WeightTraining",
+      "year": 2026
     }
   ],
   "aggregates": {
@@ -13424,6 +13445,24 @@
           "distance": 10366.8896484375,
           "elevation_gain": 53.479999989271164,
           "moving_time": 3330.9129943847656
+        },
+        "2026-12-01": {
+          "activity_ids": [
+            "25253825082"
+          ],
+          "count": 1,
+          "distance": 7505.759765625,
+          "elevation_gain": 50.85000002384186,
+          "moving_time": 2857.1720123291016
+        },
+        "2026-12-02": {
+          "activity_ids": [
+            "25263503397"
+          ],
+          "count": 1,
+          "distance": 5248.72021484375,
+          "elevation_gain": 69.07999999821186,
+          "moving_time": 2018.271987915039
         }
       },
       "VirtualRow": {
@@ -14829,6 +14868,15 @@
           "distance": 0.0,
           "elevation_gain": 0.0,
           "moving_time": 1326.489990234375
+        },
+        "2026-12-02": {
+          "activity_ids": [
+            "25264341514"
+          ],
+          "count": 1,
+          "distance": 0.0,
+          "elevation_gain": 0.0,
+          "moving_time": 1053.56005859375
         }
       },
       "Workout": {
@@ -15828,7 +15876,7 @@
     }
   },
   "garmin_profile_url": "https://connect.garmin.com/modern/profile/663381f8-7196-4b31-a1bf-d33f6f076391",
-  "generated_at": "2026-12-01T05:30:07.452894+00:00",
+  "generated_at": "2026-12-02T12:51:04.269336+00:00",
   "other_bucket": "OtherSports",
   "profile_url": "https://connect.garmin.com/modern/profile/663381f8-7196-4b31-a1bf-d33f6f076391",
   "repo": "vinisalazar/git-sweaty",
