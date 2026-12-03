@@ -14883,5 +14883,18 @@
     "start_date_local": "2026-12-02T16:55:06",
     "type": "WeightTraining",
     "year": 2026
+  },
+  {
+    "date": "2026-12-03",
+    "distance": 3720.0,
+    "elevation_gain": 0.0,
+    "id": "25273922357",
+    "moving_time": 1356.9530029296875,
+    "name": "Recovery",
+    "raw_activity_type": "treadmill_running",
+    "raw_type": "treadmill_running",
+    "start_date_local": "2026-12-03T10:43:12",
+    "type": "VirtualRun",
+    "year": 2026
   }
 ]
