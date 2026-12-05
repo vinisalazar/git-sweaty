@@ -14896,5 +14896,18 @@
     "start_date_local": "2026-12-03T10:43:12",
     "type": "VirtualRun",
     "year": 2026
+  },
+  {
+    "date": "2026-12-05",
+    "distance": 6398.81982421875,
+    "elevation_gain": 59.439999997615814,
+    "id": "25295025373",
+    "moving_time": 2270.186004638672,
+    "name": "Melbourne - Threshold",
+    "raw_activity_type": "running",
+    "raw_type": "running",
+    "start_date_local": "2026-12-05T12:20:02",
+    "type": "Run",
+    "year": 2026
   }
 ]
