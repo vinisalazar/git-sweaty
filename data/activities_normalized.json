@@ -14922,5 +14922,31 @@
     "start_date_local": "2026-12-06T15:12:24",
     "type": "Run",
     "year": 2026
+  },
+  {
+    "date": "2026-12-08",
+    "distance": 6040.75,
+    "elevation_gain": 64.23999999463558,
+    "id": "25328291127",
+    "moving_time": 2210.068000793457,
+    "name": "Melbourne - Base",
+    "raw_activity_type": "running",
+    "raw_type": "running",
+    "start_date_local": "2026-12-08T19:02:11",
+    "type": "Run",
+    "year": 2026
+  },
+  {
+    "date": "2026-12-09",
+    "distance": 0.0,
+    "elevation_gain": 0.0,
+    "id": "25337282305",
+    "moving_time": 1031.6689453125,
+    "name": "Strength",
+    "raw_activity_type": "strength_training",
+    "raw_type": "strength_training",
+    "start_date_local": "2026-12-09T10:33:00",
+    "type": "WeightTraining",
+    "year": 2026
   }
 ]
