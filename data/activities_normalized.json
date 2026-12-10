@@ -14948,5 +14948,18 @@
     "start_date_local": "2026-12-09T10:33:00",
     "type": "WeightTraining",
     "year": 2026
+  },
+  {
+    "date": "2026-12-09",
+    "distance": 9053.8603515625,
+    "elevation_gain": 65.31999999284744,
+    "id": "25339633987",
+    "moving_time": 3200.1530151367188,
+    "name": "Melbourne - Base",
+    "raw_activity_type": "running",
+    "raw_type": "running",
+    "start_date_local": "2026-12-09T18:35:30",
+    "type": "Run",
+    "year": 2026
   }
 ]
