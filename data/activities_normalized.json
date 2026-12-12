@@ -14974,5 +14974,18 @@
     "start_date_local": "2026-12-11T12:53:15",
     "type": "Run",
     "year": 2026
+  },
+  {
+    "date": "2026-12-12",
+    "distance": 1205.27001953125,
+    "elevation_gain": 0.0,
+    "id": "25368598167",
+    "moving_time": 1157.0,
+    "name": "Torquay Surfing",
+    "raw_activity_type": "surfing_v2",
+    "raw_type": "surfing_v2",
+    "start_date_local": "2026-12-12T15:51:26",
+    "type": "surfing_v2",
+    "year": 2026
   }
 ]
