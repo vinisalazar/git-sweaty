@@ -14987,5 +14987,31 @@
     "start_date_local": "2026-12-12T15:51:26",
     "type": "surfing_v2",
     "year": 2026
+  },
+  {
+    "date": "2026-12-13",
+    "distance": 6229.77978515625,
+    "elevation_gain": 31.12999999523163,
+    "id": "25379358764",
+    "moving_time": 2396.7669982910156,
+    "name": "Melbourne - Base",
+    "raw_activity_type": "running",
+    "raw_type": "running",
+    "start_date_local": "2026-12-13T18:19:58",
+    "type": "Run",
+    "year": 2026
+  },
+  {
+    "date": "2026-12-14",
+    "distance": 9215.0302734375,
+    "elevation_gain": 56.11999999731779,
+    "id": "25388358163",
+    "moving_time": 3209.0339965820312,
+    "name": "Melbourne - Threshold",
+    "raw_activity_type": "running",
+    "raw_type": "running",
+    "start_date_local": "2026-12-14T12:10:53",
+    "type": "Run",
+    "year": 2026
   }
 ]
