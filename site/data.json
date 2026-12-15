@@ -8084,6 +8084,13 @@
       "subtype": "running",
       "type": "Run",
       "year": 2026
+    },
+    {
+      "date": "2026-12-15",
+      "hour": 18,
+      "subtype": "running",
+      "type": "Run",
+      "year": 2026
     }
   ],
   "aggregates": {
@@ -13596,6 +13603,15 @@
           "distance": 9215.0302734375,
           "elevation_gain": 56.11999999731779,
           "moving_time": 3209.0339965820312
+        },
+        "2026-12-15": {
+          "activity_ids": [
+            "25400232324"
+          ],
+          "count": 1,
+          "distance": 11236.240234375,
+          "elevation_gain": 85.5,
+          "moving_time": 4016.535011291504
         }
       },
       "VirtualRow": {
@@ -16038,7 +16054,7 @@
     }
   },
   "garmin_profile_url": "https://connect.garmin.com/modern/profile/663381f8-7196-4b31-a1bf-d33f6f076391",
-  "generated_at": "2026-12-14T05:25:39.245391+00:00",
+  "generated_at": "2026-12-15T11:49:19.532553+00:00",
   "other_bucket": "OtherSports",
   "profile_url": "https://connect.garmin.com/modern/profile/663381f8-7196-4b31-a1bf-d33f6f076391",
   "repo": "vinisalazar/git-sweaty",

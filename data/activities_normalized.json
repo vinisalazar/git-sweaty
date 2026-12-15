@@ -15013,5 +15013,18 @@
     "start_date_local": "2026-12-14T12:10:53",
     "type": "Run",
     "year": 2026
+  },
+  {
+    "date": "2026-12-15",
+    "distance": 11236.240234375,
+    "elevation_gain": 85.5,
+    "id": "25400232324",
+    "moving_time": 4016.535011291504,
+    "name": "Melbourne - Long Run",
+    "raw_activity_type": "running",
+    "raw_type": "running",
+    "start_date_local": "2026-12-15T18:03:04",
+    "type": "Run",
+    "year": 2026
   }
 ]
