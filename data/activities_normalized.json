@@ -15026,5 +15026,18 @@
     "start_date_local": "2026-12-15T18:03:04",
     "type": "Run",
     "year": 2026
+  },
+  {
+    "date": "2026-12-17",
+    "distance": 6667.72021484375,
+    "elevation_gain": 69.20000000298023,
+    "id": "25420286220",
+    "moving_time": 2221.60400390625,
+    "name": "Melbourne - VO2 Max",
+    "raw_activity_type": "running",
+    "raw_type": "running",
+    "start_date_local": "2026-12-17T12:49:44",
+    "type": "Run",
+    "year": 2026
   }
 ]
