@@ -15039,5 +15039,18 @@
     "start_date_local": "2026-12-17T12:49:44",
     "type": "Run",
     "year": 2026
+  },
+  {
+    "date": "2026-12-18",
+    "distance": 5556.91015625,
+    "elevation_gain": 50.05000000074506,
+    "id": "25430146571",
+    "moving_time": 1924.0209846496582,
+    "name": "Melbourne - Base",
+    "raw_activity_type": "running",
+    "raw_type": "running",
+    "start_date_local": "2026-12-18T13:34:16",
+    "type": "Run",
+    "year": 2026
   }
 ]
